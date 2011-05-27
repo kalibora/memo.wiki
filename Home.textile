@@ -1,4 +1,1 @@
-# -*-coding:utf-8-*-
-Welcome to the memo wiki!
-
 [[読書メモ]]
