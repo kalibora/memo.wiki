@@ -1,0 +1,43 @@
+* enable sudo
+** # visudo
+** # usermod -g wheel kalibora
+
+* change init level (5 to 3)
+** sudo vi /etc/inittab
+
+* change JST
+** sudo ln -fs /usr/share/zoneinfo/Japan /etc/localtime
+
+* add dag repository
+** # rpm --import http://apt.sw.be/RPM-GPG-KEY.dag.txt
+** add /etc/yum.repos.d/dag.repo
+
+<pre># cat <<EOF > /etc/yum.repos.d/dag.repo
+[dag]
+name=Dag RPM Repository for RHEL5/CentOS5
+baseurl=http://ftp.riken.jp/Linux/dag/redhat/el5/en/\$basearch/dag/
+enabled=1
+gpgcheck=1
+gpgkey=http://apt.sw.be/RPM-GPG-KEY.dag.txt
+EOF
+</pre>
+
+* install emacs
+** mkdir ~/src
+** cd src
+**  wget ftp://ftp.ring.gr.jp/pub/GNU/emacs/emacs-23.3.tar.gz
+** tar xpvzf emacs-23.3.tar.gz
+** cd emacs-23.3
+** ./configure --without-x
+** make
+** sudo make install
+ 
+* install zsh
+** sudo yum install ncurses-devel
+** cd ~/src
+** wget http://sourceforge.net/projects/zsh/files/zsh-dev/4.3.12/zsh-4.3.12.tar.gz/download
+** tar xpvzf zsh-4.3.12.tar.gz
+** cd zsh-4.3.12/
+** ./configure --enable-multibyte --enable-locale
+** make
+** sudo make install
