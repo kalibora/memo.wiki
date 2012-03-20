@@ -1,5 +1,11 @@
 h2. GoF
-"デザインパターン (ソフトウェア) - Wikipedia":http://ja.wikipedia.org/wiki/%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3%E3%83%91%E3%82%BF%E3%83%BC%E3%83%B3_(%E3%82%BD%E3%83%95%E3%83%88%E3%82%A6%E3%82%A7%E3%82%A2)
+h3. リンク
+* "デザインパターン (ソフトウェア) - Wikipedia":http://ja.wikipedia.org/wiki/%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3%E3%83%91%E3%82%BF%E3%83%BC%E3%83%B3_(%E3%82%BD%E3%83%95%E3%83%88%E3%82%A6%E3%82%A7%E3%82%A2)
+* "Design Patterns":http://marunomaruno.web.fc2.com/DesignPatterns01.html?c=appendix#10
+* "生成パターン - オブジェクト指向設計 - ［Syboos.jp］－オープンソースポータル":http://www.syboos.jp/sysdesign/list/20080607213318360.html
+* "構造パターン - オブジェクト指向設計 - ［Syboos.jp］－オープンソースポータル":http://www.syboos.jp/sysdesign/list/20080607213605177.html
+* "振る舞いパターン - オブジェクト指向設計 - ［Syboos.jp］－オープンソースポータル":http://www.syboos.jp/sysdesign/list/20080607214032993.html
+h3. パターン
 * 生成
 ## Abstract Factory
 ## Builder
@@ -28,9 +34,12 @@ h2. GoF
 ## Visitor
 
 h2. J2EE
-"Core J2EE Patterns: Patterns index page":http://java.sun.com/blueprints/corej2eepatterns/Patterns/index.html
-"J2EE Design Patterns":http://marunomaruno.web.fc2.com/j2eeDesignPatterns31.html?c=indexjm00#10
-"patterns-wg.fuka.info.waseda.ac.jp/study/14th-yamano.pdf":http://patterns-wg.fuka.info.waseda.ac.jp/study/14th-yamano.pdf
+h3. リンク
+* "Core J2EE Patterns: Patterns index page":http://java.sun.com/blueprints/corej2eepatterns/Patterns/index.html
+* "J2EE Design Patterns":http://marunomaruno.web.fc2.com/j2eeDesignPatterns31.html?c=indexjm00#10
+* "patterns-wg.fuka.info.waseda.ac.jp/study/14th-yamano.pdf":http://patterns-wg.fuka.info.waseda.ac.jp/study/14th-yamano.pdf
+* "コアJ2EEパターン - オブジェクト指向設計 - ［Syboos.jp］－オープンソースポータル":http://www.syboos.jp/sysdesign/list/20080607214611404.html
+h3. パターン
 * プレゼンテーション層
 ## Intercepting Filter
 ## Front Controller
