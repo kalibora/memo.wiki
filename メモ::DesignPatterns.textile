@@ -27,6 +27,8 @@ h3. GoF
 ## Visitor
 
 h3. J2EE
+"Core J2EE Patterns: Patterns index page":http://java.sun.com/blueprints/corej2eepatterns/Patterns/index.html
+"J2EE Design Patterns":http://marunomaruno.web.fc2.com/j2eeDesignPatterns31.html?c=indexjm00#10
 
 h3. PofEAA
 
