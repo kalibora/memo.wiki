@@ -99,7 +99,7 @@ h3. パターン
 ## クエリーオブジェクト(QueryObject) (338)
 ## リポジトリ(Repository) (345)
 * Webプレゼンテーション
-モデルビューコントローラ(ModelViewController) (351)
+## モデルビューコントローラ(ModelViewController) (351)
 ## ページコントローラ(PageController) (354)
 ## フロントコントローラ(FrontController) (366)
 ## テンプレートビュー(TemplateView) (373)
