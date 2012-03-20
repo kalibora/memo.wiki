@@ -1,4 +1,5 @@
-h3. GoF
+h2. GoF
+"デザインパターン (ソフトウェア) - Wikipedia":http://ja.wikipedia.org/wiki/%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3%E3%83%91%E3%82%BF%E3%83%BC%E3%83%B3_(%E3%82%BD%E3%83%95%E3%83%88%E3%82%A6%E3%82%A7%E3%82%A2)
 * 生成
 ## Abstract Factory
 ## Builder
@@ -26,10 +27,29 @@ h3. GoF
 ## Template Method
 ## Visitor
 
-h3. J2EE
+h2. J2EE
 "Core J2EE Patterns: Patterns index page":http://java.sun.com/blueprints/corej2eepatterns/Patterns/index.html
 "J2EE Design Patterns":http://marunomaruno.web.fc2.com/j2eeDesignPatterns31.html?c=indexjm00#10
+"patterns-wg.fuka.info.waseda.ac.jp/study/14th-yamano.pdf":http://patterns-wg.fuka.info.waseda.ac.jp/study/14th-yamano.pdf
+* プレゼンテーション層
+## Intercepting Filter
+## Front Controller
+## View Helper
+## Composite View
+## Service to Worker
+## Dispatcer View
+* ビジネス層
+## Business Delegate
+## Data Transfer Object (Value Object)
+## Session Facade
+## Composite Entity
+## Value Object Asssembler
+## Value List Handler
+## Service Locator
+* インテグレーション層
+## Data Access Object
+## Service Activator
 
-h3. PofEAA
+h2. PofEAA
 
-h3. DDD
+h2. DDD
