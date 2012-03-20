@@ -1,1 +1,2 @@
 * [[メモ::CentOS]]
+* [[メモ::Patterns]]
