@@ -65,4 +65,74 @@ h3. パターン
 
 h2. PofEAA
 
+h3. リンク
+* "PofEAA's Wiki - PofEAAのパターンカタログ(邦訳版)":http://capsctrl.que.jp/kdmsnr/wiki/PofEAA/?CatalogOfPofEAAInJapanese
+
+h3. パターン
+* ドメインロジック
+## トランザクションスクリプト(TransactionScript) (115)
+## ドメインモデル(DomainModel) (123)
+## テーブルモジュール(TableModule) (133)
+## サービスレイヤ(ServiceLayer) (142)
+* データソースのアーキテクチャ
+## テーブルデータゲートウェイ(TableDataGateway) (153)
+## 行データゲートウェイ(RowDataGateway) (162)
+## アクティブレコード(ActiveRecord) (170)
+## データマッパー(DataMapper) (175)
+* オブジェクトリレーショナル振る舞い
+## ユニットオブワーク(UnitofWork) (197)
+## 一意マッピング(IdentityMap) (209)
+## レイジーロード(LazyLoad) (213)
+* オブジェクトリレーショナル構造
+## 一意フィールド(IdentityField) (231)
+## 外部キーマッピング(ForeignKeyMapping) (254)
+## 関連テーブルマッピング(AssociationTableMapping) (266)
+## 依存マッピング(DependentMapping) (282)
+## 組込バリュー(EmbeddedValue) (288)
+## シリアライズBLOB(SerializedLOB) (292)
+## シングルテーブル継承(SingleTableInheritance) (298)
+## クラステーブル継承(ClassTableInheritance) (306)
+## 具象テーブル継承(ConcreteTableInheritance) (314)
+## 継承マッパー(InheritanceMappers) (324)
+* オブジェクトリレーショナルメタデータマッピング
+## メタデータマッピング(MetadataMapping) (327)
+## クエリーオブジェクト(QueryObject) (338)
+## リポジトリ(Repository) (345)
+* Webプレゼンテーション
+モデルビューコントローラ(ModelViewController) (351)
+## ページコントローラ(PageController) (354)
+## フロントコントローラ(FrontController) (366)
+## テンプレートビュー(TemplateView) (373)
+## トランスフォームビュー(TransformView) (384)
+## ツーステップビュー(TwoStepView) (388)
+## アプリケーションコントローラ(ApplicationController) (403)
+* 分散
+## リモートファサード(RemoteFacade) (411)
+## データ変換オブジェクト(DataTransferObject) (425)
+* オフライン並行性
+## 軽オフラインロック(OptimisticOfflineLock) (439)
+## 重オフラインロック(PessimisticOfflineLock) (450)
+## 緩ロック(CoarseGrainedLock) (462)
+## 暗黙ロック(ImplicitLock) (474)
+* セッションステート
+## クライアントセッションステート(ClientSessionState) (479)
+## サーバセッションステート(ServerSessionState) (481)
+## データベースセッションステート(DatabaseSessionState) (485)
+* ベース
+## ゲートウェイ(Gateway) (489)
+## マッパー(Mapper) (496)
+## レイヤースーパータイプ(LayerSupertype) (497)
+## セパレートインタフェース(SeparatedInterface) (499)
+## レジストリ(Registry) (502)
+## バリューオブジェクト(ValueObject) (508)
+## マネー(Money) (510)
+## スペシャルケース(SpecialCase) (518)
+## プラグイン(Plugin) (521)
+## サービススタブ(ServiceStub) (526)
+## レコードセット(RecordSet) (530)
+
 h2. DDD
+
+h3. リンク
+
+h3. パターン
