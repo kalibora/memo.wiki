@@ -35,6 +35,14 @@ h3. パターン
 ## Template Method
 ## Visitor
 
+h2. POSA
+
+h3. リンク
+* "Amazon.co.jp： ソフトウェアアーキテクチャ―ソフトウェア開発のためのパターン体系: F. ブッシュマン, H. ローネルト, M. スタル, R. ムニエ, P. ゾンメルラード, Frank Buschmann, Hans Rohnert, Michael Stal, Regine Meunier, Peter Sommerlad, 金沢 典子, 桜井 麻里, 千葉 寛之, 水野 貴之, 関 富登志: 本":http://www.amazon.co.jp/dp/4764902834
+* "八角研究所 : Series: POSA 本でアーキテクチャパターンを勉強しよう «":http://www.hakkaku.net/series/posa-%e6%9c%ac%e3%81%a7%e3%82%a2%e3%83%bc%e3%82%ad%e3%83%86%e3%82%af%e3%83%81%e3%83%a3%e3%83%91%e3%82%bf%e3%83%bc%e3%83%b3%e3%82%92%e5%8b%89%e5%bc%b7%e3%81%97%e3%82%88%e3%81%86
+
+h3. パターン
+
 h2. J2EE
 
 h3. リンク
