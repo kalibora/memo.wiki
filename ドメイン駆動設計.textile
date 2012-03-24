@@ -155,8 +155,7 @@ bq. P.89
 同一性を取り違えるとデータの破損につながりかねない。
 
 例えば、私の名前は kalibora （本名じゃないけど）であり32歳である。
-<pre>
-name: kalibora
+<pre>name: kalibora
 age: 32
 </pre>
 
