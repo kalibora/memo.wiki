@@ -1,10 +1,11 @@
 <!-- -*- coding: utf-8 -*- -->
+
 h2. 読書メモ
-[[Code-craft]]
-[[アジャイルな見積と計画づくり]]
-[[ソフトウェアエンジニアリングの研修]]
+* [[Code-craft]]
+* [[アジャイルな見積りと計画づくり]]
+* [[ソフトウェアエンジニアリング新人研修]]
 
 h2. misc
-[[CentOS]]
-[[DesignPatterns]]
+* [[CentOS]]
+* [[DesignPatterns]]
 
