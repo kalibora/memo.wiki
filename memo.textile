@@ -1,2 +1,0 @@
-* [[メモ::CentOS]]
-* [[メモ::DesignPatterns]]
