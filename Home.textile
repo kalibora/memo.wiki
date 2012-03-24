@@ -1,10 +1,1 @@
-<!-- -*- coding: utf-8 -*- -->
-
-h2. 読書メモ
-* [[reading_Code-craft]]
-* [[reading_アジャイルな見積りと計画づくり]]
-* [[reading_ソフトウェアエンジニアリングの新人研修]]
-
-h2. misc
-* [[misc_CentOS]]
-* [[misc_DesignPatterns]]
+<!-- -*- coding: utf-8 -*- -->h2. 読書メモ* [[reading_Code-craft]]* [[reading_アジャイルな見積りと計画づくり]]* [[reading_ソフトウェアエンジニアリングの新人研修]]h2. misc* [[misc_CentOS]]* [[misc_DesignPatterns]]
