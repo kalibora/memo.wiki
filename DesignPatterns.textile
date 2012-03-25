@@ -75,6 +75,7 @@ h2. PofEAA
 
 h3. リンク
 * "PofEAA's Wiki - PofEAAのパターンカタログ(邦訳版)":http://capsctrl.que.jp/kdmsnr/wiki/PofEAA/?CatalogOfPofEAAInJapanese
+* "OTN Japan - 今だからデータ・アクセスを真剣に考える！ 第2回":http://otndnld.oracle.co.jp/columns/arai-semi/data_access/2/
 
 h3. パターン
 * ドメインロジック
