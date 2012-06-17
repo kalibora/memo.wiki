@@ -75,6 +75,7 @@ h2. PofEAA
 
 h3. リンク
 * "PofEAA's Wiki - PofEAAのパターンカタログ(邦訳版)":http://capsctrl.que.jp/kdmsnr/wiki/PofEAA/?CatalogOfPofEAAInJapanese
+* "OTN Japan - 今だからデータ・アクセスを真剣に考える！ 第2回":http://otndnld.oracle.co.jp/columns/arai-semi/data_access/2/
 
 h3. パターン
 * ドメインロジック
@@ -144,5 +145,6 @@ h2. DDD
 h3. リンク
 * "ドメイン駆動設計 - Wikipedia":http://ja.wikipedia.org/wiki/%E3%83%89%E3%83%A1%E3%82%A4%E3%83%B3%E9%A7%86%E5%8B%95%E8%A8%AD%E8%A8%88
 * "[ 技術講座 ] Domain-Driven Designのエッセンス 第1回":http://www.ogis-ri.co.jp/otc/hiroba/technical/DDDEssence/chap1.html
+* "Martin Fowler's Bliki in Japanese - EvansClassification":http://capsctrl.que.jp/kdmsnr/wiki/bliki/?EvansClassification
 
 h3. パターン
