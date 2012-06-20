@@ -1,4 +1,3 @@
-
 # Environment
 
 ## eclipse
@@ -203,7 +202,8 @@
 ## その他
 * [macbook pro 買ったよ。届いたよ。 - kalibora.log](http://d.hatena.ne.jp/kalibora/20101008/1286556197)
   * chrome 入れた
-  * chrome に roboform の extention を 入れた
+      * chrome に roboform の extention を 入れた
+      * http://blog.livedoor.jp/bakorer/archives/50448796.html
   * http://pqrs.org/macosx/keyremap4macbook/document.html.ja - KeyRemap入れた
   * ランチャー - alfred 入れた
   * システム環境設定 > 共有 > コンピュータ名の変更
