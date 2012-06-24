@@ -150,6 +150,8 @@
 
 ## php-apc
 
+### brew
+
     $ brew tap josegonzalez/php
     $ brew install apc-php
 
@@ -165,6 +167,18 @@
     apc.mmap_file_mask=/tmp/apc.XXXXXX
     apc.enable_cli=1
 
+### pyrus
+
+    $ pyrus search apc
+    $ pyrus download pecl.php.net/APC
+    $ tar xpvzf APC-3.1.9.tgz
+    $ rm -i package.xml APC-3.1.9.tgz
+    $ cd APC-3.1.9
+    $ phpize
+    $ ./configure
+    $ make
+    $ make install
+
 ## php-xdebug
 
     $ brew install xdebug-php
@@ -175,9 +189,27 @@
 
 ## php-intl
 
+### brew
     $ brew install intl-php
 
 なんかこける
+
+### icu 入れないとコンパイルできない
+
+    $ brew install icu4c
+
+### pyrus
+
+    $ pyrus search intl
+    $ pyrus download pecl.php.net/intl
+    $ tar xpvzf intl-2.0.0.tgz
+    $ rm -i package.xml intl-2.0.0.tgz
+    $ cd intl-2.0.0
+    $ phpize
+    $ ./configure --with-icu-dir=/usr/local/Cellar/icu4c/4.8.1.1
+    $ mkdir c
+    $ make
+    $ make install
 
 ## Symfony2
 
