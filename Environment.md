@@ -148,24 +148,20 @@
     $ brew tap adamv/alt
     $ brew tap homebrew/dupes
 
+## php-xdebug
+
+    $ brew install xdebug-php
+
+    $ sudo vim ~/local/php/versions/5.4.0/etc/conf.d/symfony2.ini
+    [xdebug]
+    zend_extension="/usr/local/Cellar/xdebug-php/2.1.3/xdebug.so"
+
 ## php-apc
 
 ### brew
 
     $ brew tap josegonzalez/php
     $ brew install apc-php
-
-    $ sudo vim ~/local/php/versions/5.4.0/etc/conf.d/symfony2.ini
-    [apc]
-    extension="/usr/local/Cellar/apc-php/3.1.9/apc.so"
-    apc.enabled=1
-    apc.shm_segments=1
-    apc.shm_size=64M
-    apc.ttl=7200
-    apc.user_ttl=7200
-    apc.num_files_hint=1024
-    apc.mmap_file_mask=/tmp/apc.XXXXXX
-    apc.enable_cli=1
 
 ### pyrus
 
@@ -179,24 +175,41 @@
     $ make
     $ make install
 
-## php-xdebug
+これだと php5.4 でセグフォになったので・・
 
-    $ brew install xdebug-php
+### ソースから最新版をコンパイル
 
-    $ sudo vim ~/local/php/versions/5.4.0/etc/conf.d/symfony2.ini
-    [xdebug]
-    zend_extension="/usr/local/Cellar/xdebug-php/2.1.3/xdebug.so"
+    $ svn co https://svn.php.net/repository/pecl/apc/trunk ./apc-trunk
+    $ cd apc-trunk
+    $ phpize
+    $ ./configure
+    $ make
+    $ make install
+
+### php.ini の設定
+
+    $ sudo vim ~/local/php/versions/X.Y.Z/etc/conf.d/symfony2.ini
+    [apc]
+    extension = apc.so
+    apc.enabled = 1
+    apc.shm_segments = 1
+    apc.shm_size = 64M
+    apc.ttl = 7200
+    apc.user_ttl = 7200
+    apc.num_files_hint = 1024
+    apc.mmap_file_mask = /tmp/apc.XXXXXX
+    apc.enable_cli = 1
 
 ## php-intl
+
+### icu 入れないとコンパイルできない
+
+    $ brew install icu4c
 
 ### brew
     $ brew install intl-php
 
 なんかこける
-
-### icu 入れないとコンパイルできない
-
-    $ brew install icu4c
 
 ### pyrus
 
@@ -210,6 +223,12 @@
     $ mkdir c
     $ make
     $ make install
+
+### php.ini の設定
+
+    $ sudo vim ~/local/php/versions/X.Y.Z/etc/conf.d/symfony2.ini
+    [intl]
+    extension = intl.so
 
 ## Symfony2
 
