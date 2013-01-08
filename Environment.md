@@ -260,6 +260,9 @@
   * 文字入力関連
       * google IME 入れる
       * 文字入力切り替え時に表示される黒い選択ボックスを表示させない http://i-nyu.jugem.jp/?eid=3682
+  * キーボードショートカット
+      * システム環境設定 -> キーボード -> Mission Control -> 左の操作スペースに移動 ⌘← 右の操作スペースに移動 ⌘→
+          * screen の設定とかぶるため
   * システム環境設定 > 共有 > コンピュータ名の変更
   * mail の設定
   * http://www.emacsformacosx.com/ - cocoa emacs  入れた
