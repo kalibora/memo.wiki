@@ -257,6 +257,9 @@
       * http://blog.livedoor.jp/bakorer/archives/50448796.html
   * http://pqrs.org/macosx/keyremap4macbook/document.html.ja - KeyRemap入れた
   * ランチャー - alfred 入れた
+  * 文字入力関連
+      * google IME 入れる
+      * 文字入力切り替え時に表示される黒い選択ボックスを表示させない http://i-nyu.jugem.jp/?eid=3682
   * システム環境設定 > 共有 > コンピュータ名の変更
   * mail の設定
   * http://www.emacsformacosx.com/ - cocoa emacs  入れた
