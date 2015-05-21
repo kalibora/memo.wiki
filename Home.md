@@ -1,12 +1,12 @@
 <!-- -*- coding: utf-8-hfs-unix -*- -->
 
-h2. 読書メモ
+## 読書メモ
 * [[Code-craft]]
 * [[アジャイルな見積りと計画づくり]]
 * [[ソフトウェアエンジニアリングの新人研修]]
 * [[ドメイン駆動設計]]
 
-h2. misc
+## misc
 * [[CentOS]]
 * [[DesignPatterns]]
 * [[Environment]]
