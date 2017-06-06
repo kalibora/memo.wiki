@@ -5,3 +5,4 @@
 | CPU | 2.53 GHz Intel Core i5 | 2 GHz Intel Core i7 | 1.4 GHz Intel Core i5 |  |
 | Memory | 8GB 1067 MHz DDR3 | 8 GB 1600 MHz DDR3 | 8 GB 1600 MHz DDR3 |  |
 | Storage | 500GB SATA | 256GB SSD | 128GB SSD |  |
+| Weight | 2.54 kg ~ | 1.08 kg ~ | 1.35 kg ~ | | 
