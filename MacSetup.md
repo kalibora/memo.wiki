@@ -52,13 +52,14 @@ Alfred, 1Password は公式版を入れる。
         * 入力ソースとかぶるため            
         * ~~emacs使用時のコピーとかぶるため~~
 　
+### environment
+
+See: https://github.com/kalibora/environment/blob/master/Makefile
 
 ## misc
 
 * mail の設定
 * http://www.emacsformacosx.com/ - cocoa emacs  入れた
-* dotfiles の設定
-* homebrew の install (See http://yasuwagon.blogspot.com/2010/08/homebrew.html)
 * [mac で iTerm や emacs を自分的に快適に使う設定 - kalibora.log](http://d.hatena.ne.jp/kalibora/20110115/1295093129)
 
 ## memo
