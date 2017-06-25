@@ -9,6 +9,7 @@ Alfred, 1Password は公式版を入れる。
 
 * Chrome
 * Dropbox
+* Google Drive
 * 1Password
 * TotalFinder
 * Alfred
