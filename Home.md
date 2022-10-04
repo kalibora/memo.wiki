@@ -11,5 +11,5 @@
 * [[CentOS]]
 * [[DesignPatterns]]
 * [[Environment]]
-* [[MyMac]]
+* [[Macs]]
 * [[MacSetup]]
