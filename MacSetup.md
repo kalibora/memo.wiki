@@ -16,11 +16,12 @@ Alfred, 1Password は公式版を入れる。
   * activate Powerpack
 * Google IME
   * 文字入力切り替え時に表示される黒い選択ボックスを表示させない http://i-nyu.jugem.jp/?eid=3682
-* Karabiner-Elements
-  * https://github.com/tekezo/Karabiner-Elements
+* [Karabiner-Elements](https://github.com/tekezo/Karabiner-Elements)
   * `fn` と `left_control` を入れ替える
-* iTerm2
-  * https://www.iterm2.com/
+* [iTerm2](https://www.iterm2.com/)
+* [Sequel Pro](https://sequelpro.com/)
+* [TablePlus](https://tableplus.com/)
+* [DeepL](https://www.deepl.com/ja/app/)
 
 ## setting
 
